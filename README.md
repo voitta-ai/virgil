@@ -40,7 +40,7 @@ Requirements live as issues, not documents:
 - [#2 PRD](https://github.com/voitta-ai/virgil/issues/2) - scope, flow, content spec, failure states
 - [#3 ERD](https://github.com/voitta-ai/virgil/issues/3) - stack, pipeline, build order
 - [#4 Spike R-1](https://github.com/voitta-ai/virgil/issues/4) - closed: Anthropic SDK on Android
-- [#5 CI/CD](https://github.com/voitta-ai/virgil/issues/5) - not started
+- [#5 CI/CD](https://github.com/voitta-ai/virgil/issues/5) - partly done: release tagging is automated, nothing builds yet
 
 ## How it works
 
@@ -179,7 +179,10 @@ is worth hearing, not whether it is true.
   redundant until then.
 - Latency is 6-21 s end to end. The slowest runs still exceed the 20 s target
   in [#2](https://github.com/voitta-ai/virgil/issues/2).
-- No tests, no CI. See [#5](https://github.com/voitta-ai/virgil/issues/5).
+- No tests, and CI does not build. The one workflow,
+  `.github/workflows/release.yml`, checks the version bump on pull requests
+  and tags a release on `master`. See
+  [#5](https://github.com/voitta-ai/virgil/issues/5).
 
 Verified on a Pixel 10 Pro XL running Android 16, and on an API 31 emulator.
 

@@ -28,7 +28,9 @@ geosearch, narration through a provider waterfall, speech, notification, and
 the evaluation log with ratings and export. Verified end to end on a Pixel 10
 Pro XL running Android 16 and on an API 31 emulator.
 
-Not built: passive triggering (v0.2), and CI (#5).
+Not built: passive triggering (v0.2), and the build half of CI (#5). The one
+workflow, `.github/workflows/release.yml`, checks the version bump on pull
+requests and tags a release on `master`.
 
 ## Conventions
 
